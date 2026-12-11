@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-10T20:55:36Z",
+  "last_checked": "2026-12-11T21:59:48Z",
   "registers": {
     "casps": {
       "rows": 430,
-      "added": 23,
-      "removed": 16,
+      "added": 0,
+      "removed": 0,
       "reactivated": 0
     },
     "ncasp": {
       "rows": 221,
-      "added": 3,
+      "added": 0,
       "removed": 0,
       "reactivated": 0
     },
@@ -27,7 +27,7 @@
     },
     "other": {
       "rows": 1101,
-      "added": 2,
+      "added": 0,
       "removed": 0,
       "reactivated": 0
     }
