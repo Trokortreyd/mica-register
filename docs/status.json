@@ -1,22 +1,22 @@
 {
-  "last_checked": "2026-12-23T12:21:50Z",
+  "last_checked": "2026-12-24T12:31:16Z",
   "registers": {
     "casps": {
       "rows": 441,
-      "added": 21,
-      "removed": 10,
+      "added": 0,
+      "removed": 0,
       "reactivated": 0
     },
     "ncasp": {
       "rows": 726,
-      "added": 505,
-      "removed": 2,
-      "reactivated": 2
+      "added": 0,
+      "removed": 0,
+      "reactivated": 0
     },
     "emtwp": {
       "rows": 49,
-      "added": 1,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "reactivated": 0
     },
     "artzz": {
@@ -27,8 +27,8 @@
     },
     "other": {
       "rows": 1117,
-      "added": 25,
-      "removed": 9,
+      "added": 0,
+      "removed": 0,
       "reactivated": 0
     }
   },
